@@ -1,8 +1,10 @@
 Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 # DNS-Server und Client erstellen
-1. Vagrantfile erstellt (siehe das Dokument Vagrantfile)
-2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die Endung .txt löschen. 
+1. Vagrantfile erstellt (siehe das Dokument Vagrantfile):
+
+Dort habe ich sehr viel herumprobieren müssen, da man z.B. am ende einen service bin9 start aber am Anfang keinen stop machen muss, etc.
+2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die Endung .txt löschen. Das muss man machen, da sonst die Dateien als eine Text- und nicht als eine Konfigdatei gespeichert wird.
 3. Mit **vagrant up** Vagrantfile starten.
 
 # Testing
@@ -53,18 +55,6 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 ### Client
 1. mit **vagrant ssh Client** auf Client verbinden und in **etc/resolv.conf** steht: nameserver 192.168.56.100
 
-## Testing am 24.03.2018
-### Server
-1. **dig @192.168.56.100**: `dig: parse of /etc/resolv.conf failed`
-2. Im **resolv.conf**: 
-
-`nameserver 192.168.56.100`
-
-`search tbz.local`
-
-3. Im Vagrantfile die Zeilen 21 und 27 ausklammern  
-
-### Client
 
 
 
