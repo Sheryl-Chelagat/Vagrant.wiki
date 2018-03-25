@@ -1,8 +1,9 @@
 Dokumentation Sheryl's Vagrant
 1. Vagrantfile erstellt
 2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die endung .txt löschen. 
-3. Per vagrant ssh Server auf Server verbinden 
-4. Mit dig @127.0.0.1, kommt Antwort: 
+3. Mit **vagrant up** Vagrantfile starten.
+4. Per vagrant ssh Server auf Server verbinden 
+5. Mit **dig @127.0.0.1**, kommt Antwort: 
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> @127.0.0.1
 ; (1 server found)
 ;; global options: +cmd
@@ -35,7 +36,7 @@ Dokumentation Sheryl's Vagrant
 ;; WHEN: Sun Mar 25 08:56:47 UTC 2018
 ;; MSG SIZE  rcvd: 239
 
-5. Mit dig @192.168.56.100 oder mit dig @DNSServer, kommt Antwort:
+6. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> @192.168.56.100
 ; (1 server found)
 ;; global options: +cmd
@@ -68,7 +69,7 @@ Dokumentation Sheryl's Vagrant
 ;; WHEN: Sun Mar 25 09:01:33 UTC 2018
 ;; MSG SIZE  rcvd: 239
 
-6. Mit dig DNSServer.test.local, kommt Antwort (da keine Domain vorhanden ist):
+7. Mit **dig DNSServer.test.local**, kommt Antwort (da keine Domain vorhanden ist):
  dig DNSServer.test.local
 
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> DNSServer.test.local
