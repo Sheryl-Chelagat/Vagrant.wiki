@@ -1,4 +1,4 @@
-Auf folgende Weise wurde der DNS-Server und Client erstellt:
+Auf folgende Weise wurde der DNS-Server und Client (mit Hilfe von der Website https://wiki.ubuntuusers.de/Archiv/DNS-Server_Bind/) erstellt:
 
 # DNS-Server und Client erstellen
 1. Vagrantfile erstellt (siehe das Dokument Vagrantfile): Dort habe ich sehr viel herumprobieren müssen, da man z.B. am ende einen service bin9 start aber am Anfang keinen stop machen muss, etc.
