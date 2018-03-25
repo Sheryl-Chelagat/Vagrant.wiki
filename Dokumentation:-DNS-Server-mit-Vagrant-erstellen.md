@@ -4,7 +4,9 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 1. Vagrantfile erstellt (siehe das Dokument Vagrantfile):
 
 Dort habe ich sehr viel herumprobieren müssen, da man z.B. am ende einen service bin9 start aber am Anfang keinen stop machen muss, etc.
+
 2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die Endung .txt löschen. Das muss man machen, da sonst die Dateien als eine Text- und nicht als eine Konfigdatei gespeichert wird.
+
 3. Mit **vagrant up** Vagrantfile starten.
 
 # Testing
