@@ -7,6 +7,7 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 # Testing
 ## Testing am 23.03.2018
+### Server
 1. Per vagrant ssh Server auf Server verbinden 
 2. Mit **dig @127.0.0.1**, kommt Antwort: 
 
@@ -49,15 +50,19 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 `;; flags: qr rd ra ad; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0`
 
-5. mit **vagrant ssh Client** auf Client verbinden und in **etc/resolv.conf** steht: nameserver 192.168.56.100
+### Client
+1. mit **vagrant ssh Client** auf Client verbinden und in **etc/resolv.conf** steht: nameserver 192.168.56.100
 
 ## Testing am 24.03.2018
+### Server
 1. **dig @192.168.56.100**: `dig: parse of /etc/resolv.conf failed`
 2. Im **resolv.conf**: 
 
 `nameserver 192.168.56.100`
 
 `search tbz.local` 
+
+### Client
 
 
 
