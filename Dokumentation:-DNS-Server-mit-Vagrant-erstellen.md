@@ -11,12 +11,16 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 `; <<>> DiG 9.10.3-P4-Ubuntu <<>> @127.0.0.1`
 
-; (1 server found)
-;; global options: +cmd
-;; Got answer:
-;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15970
-;; flags: qr rd ra ad; QUERY: 1, ANSWER: 13, AUTHORITY: 0, ADDITIONAL: 1
-`
+`; (1 server found)`
+
+`;; global options: +cmd`
+
+`;; Got answer:`
+
+`;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15970`
+
+`;; flags: qr rd ra ad; QUERY: 1, ANSWER: 13, AUTHORITY: 0, ADDITIONAL: 1`
+
 ;; OPT PSEUDOSECTION:
 ; EDNS: version: 0, flags:; udp: 4096
 ;; QUESTION SECTION:
