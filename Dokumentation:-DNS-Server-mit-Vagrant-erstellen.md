@@ -10,8 +10,9 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 # Testing
 ## Testing am 23.03.2018
 ### Server
-1. Per vagrant ssh Server auf Server verbinden 
-2. Mit **dig @127.0.0.1**, kommt Antwort: 
+1. Per **vagrant ssh Server** auf Server verbinden 
+2. Mit service --status-all kommt:  `[ - ]  bind9`. Dies bedeutet aber nichts richtiges, da die Anzeige nicht heisst, dass der Service wirklich nicht läuft.
+3. Mit **dig @127.0.0.1**, kommt Antwort: 
 
 `; <<>> DiG 9.10.3-P4-Ubuntu <<>> @127.0.0.1`
 
@@ -25,7 +26,7 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 `;; flags: qr rd ra ad; QUERY: 1, ANSWER: 13, AUTHORITY: 0, ADDITIONAL: 1`
 
-3. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
+4. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
 
 `; <<>> DiG 9.10.3-P4-Ubuntu <<>> @192.168.56.100`
 
@@ -40,7 +41,7 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 `;; flags: qr rd ra ad; QUERY: 1, ANSWER: 13, AUTHORITY: 0, ADDITIONAL: 1`
 
 
-4. Mit **dig DNSServer.test.local**, kommt Antwort (da keine Domain vorhanden ist):
+5. Mit **dig DNSServer.test.local**, kommt Antwort (da keine Domain vorhanden ist):
  
 `; <<>> DiG 9.10.3-P4-Ubuntu <<>> DNSServer.test.local`
 
