@@ -1,7 +1,7 @@
 Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 ## DNS-Server und Client erstellen
-1. Vagrantfile erstellt
+1. Vagrantfile erstellt (siehe das Dokument Vagrantfile)
 2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die endung .txt löschen. 
 3. Mit **vagrant up** Vagrantfile starten.
 
