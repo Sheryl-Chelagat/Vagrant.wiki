@@ -1,7 +1,5 @@
 ## Beschreibung
-"DNS-Server mit allen Konfigurationen
-evtl. mit Scripteinlesungen für die Konfiguration
-und einem Client"
+"DNS-Server mit allen Konfigurationen mit einem Shared Folder um Dateien vom Gerät in die VM zu übertragen, für die Konfiguration und einem Client"
 
 ## Services auf Server 1
 DNS-Server
