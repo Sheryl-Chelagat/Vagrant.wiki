@@ -2,7 +2,7 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 ## DNS-Server und Client erstellen
 1. Vagrantfile erstellt (siehe das Dokument Vagrantfile)
-2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die endung .txt löschen. 
+2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die Endung .txt löschen. 
 3. Mit **vagrant up** Vagrantfile starten.
 
 ## Testing
@@ -20,7 +20,6 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 `;; ->>HEADER<<- opcode: QUERY, status: NOERROR, id: 15970`
 
 `;; flags: qr rd ra ad; QUERY: 1, ANSWER: 13, AUTHORITY: 0, ADDITIONAL: 1`
-
 
 3. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
 
