@@ -1,9 +1,13 @@
-Dokumentation Sheryl's Vagrant
+Auf folgende Weise wurde der DNS-Server und Client erstellt:
+
+## DNS-Server und Client erstellen
 1. Vagrantfile erstellt
 2. Die Dokumente named.conf.local, db.56.168.192, db.test.local, bind9 und resolv.conf erstellen und die endung .txt löschen. 
 3. Mit **vagrant up** Vagrantfile starten.
-4. Per vagrant ssh Server auf Server verbinden 
-5. Mit **dig @127.0.0.1**, kommt Antwort: 
+
+## Testing
+1. Per vagrant ssh Server auf Server verbinden 
+2. Mit **dig @127.0.0.1**, kommt Antwort: 
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> @127.0.0.1
 ; (1 server found)
 ;; global options: +cmd
@@ -36,7 +40,7 @@ Dokumentation Sheryl's Vagrant
 ;; WHEN: Sun Mar 25 08:56:47 UTC 2018
 ;; MSG SIZE  rcvd: 239
 
-6. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
+3. Mit **dig @192.168.56.100** oder mit **dig @DNSServer**, kommt Antwort:
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> @192.168.56.100
 ; (1 server found)
 ;; global options: +cmd
@@ -69,7 +73,7 @@ Dokumentation Sheryl's Vagrant
 ;; WHEN: Sun Mar 25 09:01:33 UTC 2018
 ;; MSG SIZE  rcvd: 239
 
-7. Mit **dig DNSServer.test.local**, kommt Antwort (da keine Domain vorhanden ist):
+4. Mit **dig DNSServer.test.local**, kommt Antwort (da keine Domain vorhanden ist):
  dig DNSServer.test.local
 
 ; <<>> DiG 9.10.3-P4-Ubuntu <<>> DNSServer.test.local
@@ -85,5 +89,7 @@ Dokumentation Sheryl's Vagrant
 ;; SERVER: 10.0.2.3#53(10.0.2.3)
 ;; WHEN: Sun Mar 25 09:05:59 UTC 2018
 ;; MSG SIZE  rcvd: 38
+
+5. mit **vagrant ssh Client** auf Client verbinden und in **etc/resolv.conf** steht: nameserver 192.168.56.100
 
 
