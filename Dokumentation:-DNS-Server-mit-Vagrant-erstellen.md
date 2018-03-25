@@ -60,7 +60,9 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 
 `nameserver 192.168.56.100`
 
-`search tbz.local` 
+`search tbz.local`
+
+3. Im Vagrantfile die Zeilen 21 und 27 ausklammern  
 
 ### Client
 
