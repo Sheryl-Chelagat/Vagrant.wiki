@@ -54,7 +54,9 @@ Auf folgende Weise wurde der DNS-Server und Client erstellt:
 ## Testing am 24.03.2018
 1. **dig @192.168.56.100**: `dig: parse of /etc/resolv.conf failed`
 2. Im **resolv.conf**: 
+
 `nameserver 192.168.56.100`
+
 `search tbz.local` 
 
 
