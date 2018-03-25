@@ -68,5 +68,21 @@ Dokumentation Sheryl's Vagrant
 ;; WHEN: Sun Mar 25 09:01:33 UTC 2018
 ;; MSG SIZE  rcvd: 239
 
-6. Mit dig DNSServer.test.local, kommt Antwort:
+6. Mit dig DNSServer.test.local, kommt Antwort (da keine Domain vorhanden ist):
+ dig DNSServer.test.local
+
+; <<>> DiG 9.10.3-P4-Ubuntu <<>> DNSServer.test.local
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 58678
+;; flags: qr rd ra ad; QUERY: 1, ANSWER: 0, AUTHORITY: 0, ADDITIONAL: 0
+
+;; QUESTION SECTION:
+;DNSServer.test.local.          IN      A
+
+;; Query time: 7 msec
+;; SERVER: 10.0.2.3#53(10.0.2.3)
+;; WHEN: Sun Mar 25 09:05:59 UTC 2018
+;; MSG SIZE  rcvd: 38
+
 
